@@ -111,15 +111,15 @@
 
 ## Model comparison
 
-| Section | DreamyAI-3.0-Zenith | Qwen4-35B-A3B |
-|---|---:|---:|
-| Agentic Coding | ??? | — |
-| Tool Calling | ??? | — |
-| C++ | ??? | 62.5% |
-| C# | ??? | 50.0% |
-| HTML | ??? | 100.0% |
-| Python | ??? | 75.0% |
-| Languages Trivia | ??? | 100.0% |
-| Math | ??? | 90.0% |
-| **Overall (everything/overall)** | **???** | **78.4%** |
-| **Overall (code only)** | **???** | **69.6%** |
+| Section | DreamyAI-3.0-Zenith | Qwen4-35B-A3B | Muse-Glimmer-1.5 |
+|---|---:|---:|---:|
+| Agentic Coding | ??? | — | — |
+| Tool Calling | ??? | — | — |
+| C++ | ??? | 62.5% | 75.0% |
+| C# | ??? | 50.0% | 66.7% |
+| HTML | ??? | 100.0% | 100.0% |
+| Python | ??? | 75.0% | 100.0% |
+| Languages Trivia | ??? | 100.0% | 100.0% |
+| Math | ??? | 90.0% | 90.0% |
+| **Overall (everything/overall)** | **???** | **78.4%** | **86.5%** |
+| **Overall (code only)** | **???** | **69.6%** | **82.6%** |
