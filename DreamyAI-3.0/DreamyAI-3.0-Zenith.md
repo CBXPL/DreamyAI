@@ -1,4 +1,4 @@
-# Benchmark (COMING SOON)
+# Benchmark (COMING SOON, model is being benchmarked)
 
 ## Technical details:
 **Model type** Mixture of Experts (MoE)
@@ -10,4 +10,116 @@
 **DreamyAI-3.0-Zenith will be the new-next level, fast and strong agent for agentic coding, with majorly improved code reasoning, multi-step reasoning and even more!**
 
 
-**Warning**: Model is not yet pubicly released
+**Warning**: Model is not yet publicly released
+
+## Benchmark Version: **DreamyAIBench-3.0**
+
+| Model | Context | Token Speed | Thinking |
+|---|---|---:|---|
+| DreamyAI-3.0-Zenith | ??? | ??? | Enabled |
+
+## Agentic coding
+
+| Metric | Score |
+|---|---:|
+| **Overall** | **???** |
+
+## Tool calling
+
+| Metric | Score |
+|---|---:|
+| **Overall** | **???** |
+
+## C++
+
+| Metric | Score |
+|---|---:|
+| Tasks | 24 |
+| Syntax | ??? |
+| Consistency | ??? |
+| Requirements | ??? |
+| Efficiency | ??? |
+| **Overall** | **???** |
+
+## C#
+
+| Metric | Score |
+|---|---:|
+| Tasks | 16 |
+| Syntax | ??? |
+| Consistency | ??? |
+| Requirements | ??? |
+| Efficiency | ??? |
+| **Overall** | **???** |
+
+## HTML
+
+| Metric | Score |
+|---|---:|
+| Tasks | 20 |
+| Syntax | ??? |
+| Consistency | ??? |
+| Requirements | ??? |
+| Efficiency | ??? |
+| Styling | ??? |
+| **Overall** | **???** |
+
+## Python
+
+| Metric | Score |
+|---|---:|
+| Tasks | 10 |
+| Syntax | ??? |
+| Consistency | ??? |
+| Requirements | ??? |
+| Efficiency | ??? |
+| **Overall** | **???** |
+
+## Languages Trivia
+
+| Metric | Score |
+|---|---:|
+| Tasks | 10 |
+| Accuracy | ??? |
+| Depth | ??? |
+| **Overall** | **???** |
+
+## Math
+
+| Metric | Score |
+|---|---:|
+| Tasks | 10 |
+| Easy-Advanced | ??? |
+| Very Hard | ??? |
+| Ultra-Hard | ??? |
+| **Overall** | **???** |
+
+## Overall
+
+| Section | Score |
+|---|---:|
+| Agentic Coding | ??? |
+| Tool Calling | ??? |
+| C++ | ??? |
+| C# | ??? |
+| HTML | ??? |
+| Python | ??? |
+| Languages Trivia | ??? |
+| Math | ??? |
+| **Overall (everything/overall)** | **???** |
+| **Overall (code only)** | **???** |
+
+## Model comparison
+
+| Section | DreamyAI-3.0-Zenith | Qwen4-35B-A3B |
+|---|---:|---:|
+| Agentic Coding | ??? | — |
+| Tool Calling | ??? | — |
+| C++ | ??? | 62.5% |
+| C# | ??? | 50.0% |
+| HTML | ??? | 100.0% |
+| Python | ??? | 75.0% |
+| Languages Trivia | ??? | 100.0% |
+| Math | ??? | 90.0% |
+| **Overall (everything/overall)** | **???** | **78.4%** |
+| **Overall (code only)** | **???** | **69.6%** |
