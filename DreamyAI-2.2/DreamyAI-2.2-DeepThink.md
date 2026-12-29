@@ -1,4 +1,4 @@
-# Benchmark (COMING SOON, IN LEARNING PROCESS)
+# Benchmark (CANCELLED)
 
 ## Technical details:
 **Model type** Compact-Dense
