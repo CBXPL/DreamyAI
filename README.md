@@ -8,4 +8,8 @@ DreamyAI Benchmarks.
 
 
 
-**DreamyAI 2.2 Series: 1/? (2.1 was an one model serie that was fully private)**
+**DreamyAI 2.2 Series: 2/3 (2.1 was an one model serie that was fully private)**
+
+
+
+**DreamyAI 3.0 Series: 0/?**
