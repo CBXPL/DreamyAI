@@ -2,6 +2,8 @@
 
 ## Technical details:
 **Model type** Mixture of Experts (MoE)
+
+
 **Parameters** 40B
 
 
