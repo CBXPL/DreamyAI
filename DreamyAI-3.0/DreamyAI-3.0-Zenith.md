@@ -111,15 +111,15 @@
 
 ## Model comparison
 
-| Section | DreamyAI-3.0-Zenith | Qwen4-35B-A3B | Muse-Glimmer-1.5 |
-|---|---:|---:|---:|
-| Agentic Coding | ??? | — | — |
-| Tool Calling | ??? | — | — |
-| C++ | ??? | 62.5% | 75.0% |
-| C# | ??? | 50.0% | 66.7% |
-| HTML | ??? | 100.0% | 100.0% |
-| Python | ??? | 75.0% | 100.0% |
-| Languages Trivia | ??? | 100.0% | 100.0% |
-| Math | ??? | 90.0% | 90.0% |
-| **Overall (everything/overall)** | **???** | **78.4%** | **86.5%** |
-| **Overall (code only)** | **???** | **69.6%** | **82.6%** |
+| Section | DreamyAI-3.0-Zenith | Qwen4-35B-A3B | Muse-Glimmer-1.5 | deepseek-v4.1-flash-1017 | Claude Sonnet 5.6 |
+|---|---:|---:|---:|---:|---:|
+| Agentic Coding | ??? | — | — | 86.0% | 91.0% |
+| Tool Calling | ??? | — | — | 98.6% | 99.7% |
+| C++ | ??? | 62.5% | 75.0% | 97.9% | 100.0% |
+| C# | ??? | 50.0% | 66.7% | 96.5% | 100.0% |
+| HTML | ??? | 100.0% | 100.0% | 100.0% | 100.0% |
+| Python | ??? | 75.0% | 100.0% | 100.0% | 100.0% |
+| Languages Trivia | ??? | 100.0% | 100.0% | 100.0% | 100.0% |
+| Math | ??? | 90.0% | 90.0% | 95.2% | 100.0% |
+| **Overall (everything/overall)** | **???** | **78.4%** | **86.5%** | **96.8%** | **98.8%** |
+| **Overall (code only)** | **???** | **69.6%** | **82.6%** | **98.6%** | **100.0%** |
